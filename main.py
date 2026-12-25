@@ -1,4 +1,4 @@
-# Paper-trades momentum entries with staged buys and stop, trailing, and time-based exits.
+# Paper-trades momentum entries with staged buys and stop, trailing, and timed exits.
 """Deterministic paper-trading strategy for the pumpfun replay harness."""
 
 import os
@@ -7,24 +7,24 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor"))
 import makefun_bot
 
-WINDOW = 60
-MIN_AGE = 320
-MIN_NET_SOL = 2.6
-MIN_BUYS = 11
-MIN_BUYERS = 10
-MIN_UP = 0.10
-MAX_UP = 0.65
-MIN_RQ_SOL = 8.0
-MAX_RQ_SOL = 48.0
-STAKE_SOL = 0.12
-INITIAL_SOL = 0.08
-ADD_SOL = 0.02
-STOP = 0.04
-TRAIL = 0.25
-TRAIL_ARM = 0.11
-TP = 0.42
-MAX_HOLD = 480
-COOLDOWN = 900
+WINDOW = 45
+MIN_AGE = 250
+MIN_NET_SOL = 2.1
+MIN_BUYS = 9
+MIN_BUYERS = 9
+MIN_UP = 0.085
+MAX_UP = 0.8
+MIN_RQ_SOL = 6.0
+MAX_RQ_SOL = 55.0
+STAKE_SOL = 0.10
+INITIAL_SOL = 0.10
+ADD_SOL = 0.01
+STOP = 0.05
+TRAIL = 0.30
+TRAIL_ARM = 0.13
+TP = 0.5
+MAX_HOLD = 600
+COOLDOWN = 600
 MAX_ENTRIES_PER_COIN = 1
 BUY_SLIPPAGE_BPS = 1500
 SELL_SLIPPAGE_BPS = 10000
